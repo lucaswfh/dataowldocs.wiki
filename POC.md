@@ -8,6 +8,6 @@ Para el POC (Fecha 8/9) se decidió realizar los pasos mas básico de la aplicac
 
 ![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/POC/DiagramBackend.jpg)
 
-* Webaccess: El frontend implementado permite acceder de forma visual al servidor Express que se esta utilizando. De esta forma, podemos de una forma comoda las imagenes que llegan y (a futuro) la metadata con la que vienen acompañados.
+* Webaccess: El frontend implementado permite acceder de forma visual al servidor Express que se esta utilizando. De esta forma, podemos ver de una forma comoda las imagenes que llegan al servidor, y (a futuro) la metadata con la que vienen acompañados (usuario que la realizo, coordenadas de GPS, etc).
 
 ![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/POC/DiagramWebaccess.jpg)

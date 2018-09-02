@@ -5,3 +5,9 @@ Para el POC (Fecha 8/9) se decidió realizar los pasos mas básico de la aplicac
 ![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/POC/DiagramMobile.jpg)
 
 * Backend: El servidor backend implementado es el mas basico, de modo que sirva unicamente para propositos de testeos iniciales. A futuro, se va a implementar con MongoDB una base de datos apropiada.
+
+![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/POC/DiagramBackend.jpg)
+
+* Webaccess: El frontend implementado permite acceder de forma visual al servidor Express que se esta utilizando. De esta forma, podemos de una forma comoda las imagenes que llegan y (a futuro) la metadata con la que vienen acompañados.
+
+![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/POC/DiagramWebaccess.jpg)

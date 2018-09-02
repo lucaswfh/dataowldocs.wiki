@@ -1,1 +1,1 @@
-Welcome to the dataowldocs wiki!
+Wiki centralizada en donde se ira subiendo la informacion de cada sprint/iteracion realizada en cada aspecto de la aplicacion.

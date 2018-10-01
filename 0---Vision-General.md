@@ -7,4 +7,12 @@ Las tecnologias utilizadas son las siguientes:
 --------------------------------------
 * Plataforma de Deploy en Cloud: Heroku
 
-Se iran cargando las Pages con cada entrega y denotando las implementaciones de cada iteracion; y los cambios respecto a las versiones previas
+Se iran cargando las Pages con cada entrega y denotando las implementaciones de cada iteracion; y los cambios respecto a las versiones previas.
+-----------------------------------------------------
+Código de Colores:
+
+* Verde: Se mantuvo igual respecto al Sprint anterior
+* Naranja: Se modifico respecto al Sprint anterior
+* Rojo: Se elimino respecto al Sprint anterior
+* Amarillo: Se agrego respecto al Sprint anterior
+------------------------------------------------------

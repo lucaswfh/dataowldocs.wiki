@@ -5,6 +5,6 @@ Las tecnologias utilizadas son las siguientes:
 * Backend: Express/NodeJS - MongoDB
 * Webaccess: Angular/Bootstrap
 --------------------------------------
-* Plataforma de Deploy: Heroku
+* Plataforma de Deploy en Cloud: Heroku
 
 Se iran cargando las Pages con cada entrega y denotando las implementaciones de cada iteracion; y los cambios respecto a las versiones previas

@@ -2,7 +2,9 @@ Como ya se explico en el Readme, DATAOWL es una aplicación de envío de datos, 
 
 Las tecnologias utilizadas son las siguientes:
 * Mobile: Android Kotlin (Java)
-* Backend: Express/NodeJS - MongoDB (de momento aun sin implementar)
+* Backend: Express/NodeJS - MongoDB
 * Webaccess: Angular/Bootstrap
+
+* Plataforma de Deploy: Heroku
 
 Se iran cargando las Pages con cada entrega y denotando las implementaciones de cada iteracion; y los cambios respecto a las versiones previas

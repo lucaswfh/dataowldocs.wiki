@@ -4,7 +4,7 @@ Para el Sprint 1 (Fecha 6/10) se decidieron cambiar algunos detalles menores (co
 
 ![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/Sprint1/DiagramMobile.jpg)
 
-* Backend: Se logro implementar MongoDB justo al ya existente servidor Express+Node. De esta forma ya se pueden guardar usuarios y posts realizados. Todo el server Backend fue subido a Heroku, por lo que ya se pueden realizar envios al mismo sin estar en la misma red.
+* Backend: Se implemento Auth0 sobre el backend, para que todos los movimientos deban realizarse autenticado y de forma segura. Ademas se logro implementar MongoDB justo al ya existente servidor Express+Node. De esta forma ya se pueden guardar usuarios y posts realizados. Todo el server Backend fue subido a Heroku, por lo que ya se pueden realizar envios al mismo sin estar en la misma red.
 
 ![](https://github.com/lucaswfh/dataowldocs/blob/master/assests/img/Sprint1/DiagramBackend.jpg)
 

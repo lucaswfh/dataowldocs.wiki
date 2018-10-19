@@ -4,6 +4,10 @@ Las tecnologias utilizadas son las siguientes:
 * Mobile: Android Kotlin (Java)
 * Backend: Express/NodeJS - MongoDB
 * Webaccess: Angular/Bootstrap
+
+Los 3 componentes principales implementan conexiones y configuraciones particulares, pero no presentan grandes componentes. 
+- En la parte de Mobile, podemos destacar el ImageHandler: Una clase que se encarga de la creacion del archivo donde se va a manipular la imagen sacada; y la preparacion de este junto con la metadata, para el envio al backend.
+- En el backend, se encuentra modularizado en archivos que separan las categorias, como "auth0", "cors" o la clase de modelo "user", el cual setea la estructura del Usuario usando Mongoose.
 --------------------------------------
 * Plataforma de Deploy en Cloud: Heroku
 
